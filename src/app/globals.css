@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: hsl(43, 96%, 56%);
+    --background: hsl(0, 0%, 4%);
+    --card: hsl(0, 0%, 8%);
+    --card-light: hsl(0, 0%, 11%);
+    --border: hsl(0, 0%, 18%);
+    --muted: hsl(0, 0%, 65%);
+  }
+
+  * { border-color: hsl(0, 0%, 18%); box-sizing: border-box; }
+
+  body {
+    background: hsl(0, 0%, 4%);
+    color: hsl(0, 0%, 98%);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 0.02em;
+  }
+}
+
+@layer utilities {
+  .text-gold { color: hsl(43, 96%, 56%); }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(43, 96%, 56%), hsl(35, 100%, 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gold { background: hsl(43, 96%, 56%); }
+  .bg-gradient-gold { background: linear-gradient(135deg, hsl(43, 96%, 56%), hsl(35, 100%, 50%)); }
+  .bg-gradient-dark { background: linear-gradient(180deg, hsl(0,0%,4%), hsl(0,0%,8%)); }
+  .bg-card-custom { background: hsl(0, 0%, 8%); }
+  .bg-card-light { background: hsl(0, 0%, 11%); }
+  .border-gold { border-color: hsl(43, 96%, 56%); }
+  .shadow-gold { box-shadow: 0 0 40px hsl(43 96% 56% / 0.2); }
+  .glass {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .animate-fade-up { animation: fadeUp 0.6s ease-out forwards; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: hsl(0,0%,6%); }
+  ::-webkit-scrollbar-thumb { background: hsl(0,0%,20%); border-radius: 3px; }
+  ::selection { background: hsl(43, 96%, 56%); color: #000; }
+}
