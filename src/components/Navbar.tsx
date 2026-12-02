@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import Image from "next/image"
+import ChristmasTree from "@/components/ChristmasTree"
 import { Menu, X, Calendar } from "lucide-react"
 import { usePathname } from "next/navigation"
 
@@ -35,6 +36,7 @@ export default function Navbar() {
         <div className="container mx-auto px-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <Image src="/logo2.png" alt="Refinish PHC" width={90} height={90} className="object-contain" />
+            <ChristmasTree size={32} />
           </Link>
 
           {/* Desktop */}
